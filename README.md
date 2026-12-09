@@ -1,6 +1,6 @@
 # Olá! Eu sou o Felipe Silva 👋
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=120&section=header&fontSize=30&fontColor=fff&animation=twinkling&fontAligny=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=120&section=header"/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=0EA5E9&size=28&center=true&vCenter=true&width=1000&lines=Desenvolvedor+Front-end;React+%7C+TypeScript;Seja+bem-vindo!)](https://git.io/typing-svg)
 
@@ -12,36 +12,14 @@ Atualmente desenvolvo ferramentas utilizadas em operação logística e busco op
 
 ### 🚀 Projetos em Destaque
 
-<p>
-  <a href="https://github.com/fel1pe-r-s/Bingo-2.0">
-    <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=fel1pe-r-s&repo=Bingo-2.0&theme=tokyonight&show_owner=false" alt="Bingo 2.0"/>
-  </a>
-  <a href="https://github.com/fel1pe-r-s/WellnessThesis">
-    <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=fel1pe-r-s&repo=WellnessThesis&theme=tokyonight&show_owner=false" alt="WellnessThesis"/>
-  </a>
-  <a href="https://github.com/fel1pe-r-s/GDashChallenge">
-    <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=fel1pe-r-s&repo=GDashChallenge&theme=tokyonight&show_owner=false" alt="GDash Challenge"/>
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/fel1pe-r-s/TaskManagementApp">
-    <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=fel1pe-r-s&repo=TaskManagementApp&theme=tokyonight&show_owner=false" alt="Task Management App"/>
-  </a>
-  <a href="https://github.com/fel1pe-r-s/FocusTimeChallenge">
-    <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=fel1pe-r-s&repo=FocusTimeChallenge&theme=tokyonight&show_owner=false" alt="Focus Time Challenge"/>
-  </a>
-  <a href="https://github.com/fel1pe-r-s/DevFinance">
-    <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=fel1pe-r-s&repo=DevFinance&theme=tokyonight&show_owner=false" alt="DevFinance"/>
-  </a>
-</p>
-
-**Links rápidos dos deploys:**
-- 🛒 [Bingo 2.0](https://bingo-five-phi.vercel.app/)
-- 🌿 [WellnessThesis](https://wellnessthesis.com/)
-- 📊 [GDash Challenge](https://desafio-gdash.vercel.app/)
-- ⏱️ [Focus Time](https://desafio-focus-time.netlify.app/)
-- 💰 [DevFinance](https://discover-devfinace.netlify.app/)
+| Projeto | Descrição | Links |
+|---------|-----------|-------|
+| **Bingo 2.0** | Dashboard em React + TypeScript para busca de produtos em operação logística | [Live](https://bingo-five-phi.vercel.app/) • [Código](https://github.com/fel1pe-r-s/Bingo-2.0) |
+| **WellnessThesis** | Projeto completo na área de bem-estar e saúde | [Live](https://wellnessthesis.com/) • [Código](https://github.com/fel1pe-r-s/WellnessThesis) |
+| **GDash Challenge** | Dashboard interativo desenvolvido como desafio técnico | [Live](https://desafio-gdash.vercel.app/) • [Código](https://github.com/fel1pe-r-s/GDashChallenge) |
+| **Task Management App** | Aplicação de gerenciamento de tarefas | [Código](https://github.com/fel1pe-r-s/TaskManagementApp) |
+| **Focus Time Challenge** | Timer Pomodoro com tema claro/escuro | [Live](https://desafio-focus-time.netlify.app/) • [Código](https://github.com/fel1pe-r-s/FocusTimeChallenge) |
+| **DevFinance** | Aplicação de controle financeiro | [Live](https://discover-devfinace.netlify.app/) • [Código](https://github.com/fel1pe-r-s/DevFinance) |
 
 ---
 
@@ -62,14 +40,12 @@ Atualmente desenvolvo ferramentas utilizadas em operação logística e busco op
 ### 📌 Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/fel1pe-r-s/" target="_blank">
+  <a href="https://www.linkedin.com/in/fel1pe-r-s/">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/fel1pe-r-s" target="_blank">
+  <a href="https://github.com/fel1pe-r-s">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
----
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=100&section=footer"/>
